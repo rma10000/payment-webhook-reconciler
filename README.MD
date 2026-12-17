@@ -1,4 +1,7 @@
 # Payment Webhook Reconciler
+
+[![webhook_ci](https://github.com/rma10000/payment-webhook-reconciler/actions/workflows/webhook_ci.yml/badge.svg)](https://github.com/rma10000/payment-webhook-reconciler/actions/workflows/webhook_ci.yml)
+
 A local payment webhook simulator and SQL audit tool built with Python, FastAPI, and SQLite that checks event_id idempotency keys, tests retry backoffs, and catches dropped events (£0 runtime cost)
 
 ## Why I Built This 
